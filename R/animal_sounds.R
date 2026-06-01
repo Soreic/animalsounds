@@ -2,7 +2,8 @@
 
 #' Print the Sound an Animal Makes
 #' 
-#' Prints the sound an animal makes. 
+#' Prints the **sound** an *animal* makes. 
+#' It is a wrapper to [paste0()].
 #'
 #' @param animal A string
 #' @param sound A string
