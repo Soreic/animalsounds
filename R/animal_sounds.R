@@ -1,3 +1,18 @@
+
+
+#' Print the Sound an Animal Makes
+#' 
+#' Prints the sound an animal makes. 
+#'
+#' @param animal A string
+#' @param sound A string
+#'
+#' @returns A string with the animal and sound
+#'
+#' @export
+#' @examples
+#' animal_sounds("dog", "woof")
+
 animal_sounds <- function(animal, sound) {
   stopifnot(is.character(animal) & length(animal) == 1)
   stopifnot(is.character(sound) & lengths(sound) == 1)
