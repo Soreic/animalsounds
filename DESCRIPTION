@@ -11,3 +11,8 @@ Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
 URL: https://github.com/Soreic/animalsounds
 BugReports: https://github.com/Soreic/animalsounds/issues
+Imports: 
+    cli,
+    rlang
+Suggests: 
+    withr
