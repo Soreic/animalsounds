@@ -16,3 +16,6 @@ Imports:
     rlang
 Suggests: 
     withr
+Depends: 
+    R (>= 3.5)
+LazyData: true
