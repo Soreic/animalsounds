@@ -1,11 +1,14 @@
 Package: animalsounds
-Title: What the Package Does (One Line, Title Case)
+Title: Sound that Animals Make
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    c(person("Ella", "KAYE", , "first.last@example.com", role = c("cre", "aut")),
+    person("Sophie", "Reichert", , "first.last@example.com", role = "aut"))
+Description: 
+    This pacakge takes different animals and their sounds as
+    input and gives back a sentence that tells which sound
+    animals make. 
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 8.0.0
@@ -15,7 +18,9 @@ Imports:
     cli,
     rlang
 Suggests: 
+    testthat (>= 3.0.0),
     withr
 Depends: 
     R (>= 3.5)
 LazyData: true
+Config/testthat/edition: 3
